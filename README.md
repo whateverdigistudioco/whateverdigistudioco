@@ -25,7 +25,7 @@
 #### Detection & SIEM
 | Product | Price |
 |---|---:|
-| [Query Building Across SIEMs — Splunk SPL, KQL & ES|QL Investigation Queries](https://whateverdigistudioco.gumroad.com/l/venmcd) | **$12.99** |
+| [Query Building Across SIEMs — Splunk SPL, KQL & ES\|QL Investigation Queries](https://whateverdigistudioco.gumroad.com/l/venmcd) | **$12.99** |
 
 #### Incident Response & Phishing
 | Product | Price |
