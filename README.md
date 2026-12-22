@@ -112,7 +112,7 @@ Windowlight to Harvest · Printable To-Do Lists · UGC Creative Vault · 30-Day 
 
 ## ✦ Category
 
-**Profile** · Whatever Digi Studio Co · Dubai, UAE
+**Profile** · Whatever Digi Studio Co
 
 ## ✦ Install / Open
 
@@ -125,8 +125,8 @@ Premium digital products, platforms and open-source tools.
 ## ✦ Reference
 
 - [All Links](https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/) · [Brand Website / Shop](https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/) · [Gumroad](https://whateverdigistudioco.gumroad.com) · [Etsy](https://www.etsy.com/shop/WhateverDigiStudioCo)
-- [LinkedIn Company Page](https://www.linkedin.com/company/whateverdigistudioco/) · [LinkedIn — Salahuddin Satti](https://www.linkedin.com/in/salahuddin-satti-308321147/)
-- Owner: [GitHub — Owner](https://github.com/SSatti38)
+- [LinkedIn Company Page](https://www.linkedin.com/company/whateverdigistudioco/)
+
 
 ## ✦ Related in Profile
 
