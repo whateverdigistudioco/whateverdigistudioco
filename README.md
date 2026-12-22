@@ -1,16 +1,35 @@
-## Hi there 👋
+# Whatever Digi Studio Co
 
-<!--
-**whateverdigistudioco/whateverdigistudioco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Premium digital templates, tools & resources — every official shop and social link, gathered in one place.
 
-Here are some ideas to get you started:
+**CREATE SMARTER ◆ WORK BETTER ◆ GO DIGITAL**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Dubai, UAE
+
+## 🔗 All links
+
+👉 **[whateverdigistudioco.github.io/Whatever-Digi-Studio-Co](https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/)**
+
+## 🛒 Shops
+
+- [Gumroad](https://whateverdigistudioco.gumroad.com/)
+- [Etsy](https://whateverdigistudioco.etsy.com/)
+
+## 📱 Socials
+
+- [Instagram @whateverdigistudioco](https://www.instagram.com/whateverdigistudioco/)
+- [Threads @whateverdigistudioco](https://www.threads.com/@whateverdigistudioco)
+- [TikTok @whateverdigistudioco](https://www.tiktok.com/@whateverdigistudioco)
+- [X @WhateverDigiStu](https://x.com/WhateverDigiStu)
+- [Pinterest whateverdigistudioco](https://www.pinterest.com/whateverdigistudioco/)
+- [Reddit u/whateverdigistudioco](https://www.reddit.com/user/whateverdigistudioco/)
+- [Substack](https://ss448.substack.com/)
+- [Facebook Page](https://www.facebook.com/profile.php?id=61597831323197)
+- [LinkedIn](https://www.linkedin.com/in/salahuddin-satti-308321147)
+
+## ⭐ Headline bundles
+
+- SOC Analyst Starter Path — 3-Product Bundle: **$69**
+- SOC Core Collection — 10 products including Masterclass: **$79.99**
+- Complete SOC Analyst Library — All 13 Products: **$89.99**
+- Free Phishing Investigation Checklist: **FREE** on [Gumroad](https://whateverdigistudioco.gumroad.com/)
